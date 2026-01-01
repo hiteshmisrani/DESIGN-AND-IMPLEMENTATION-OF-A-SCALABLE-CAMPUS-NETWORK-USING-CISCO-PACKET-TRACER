@@ -1,0 +1,2 @@
+# DESIGN-AND-IMPLEMENTATION-OF-A-SCALABLE-CAMPUS-NETWORK-USING-CISCO-PACKET-TRACER
+This project designs a scalable campus network in Cisco Packet Tracer. Using a hierarchical model with routers and multilayer switches, it implements efficient inter-VLAN routing for secure segmentation and centralized management. The solution overcomes flat network limits, creating a robust, high-speed foundation for modern digital infrastructure.
